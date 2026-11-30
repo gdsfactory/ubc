@@ -2,6 +2,19 @@
 
 <!-- towncrier release notes start -->
 
+## [3.3.5](https://github.com/gdsfactory/ubc/releases/tag/v3.3.5) - 2026-11-11
+
+- update gdsfactory to 9.51
+- add UBC sample projects
+- add type tags to all components
+- add layer transitions to the PDK
+- enable sbend routing in `route_bundle` strategies
+- switch docs to zensical and add an interactive layer stack diagram
+- remove doroutes and A* routing strategies
+- better labels
+- add ports for tests
+
+
 ## [3.3.4](https://github.com/gdsfactory/ubc/releases/tag/v3.3.4) - 2026-02-24
 
 - update gdsfactory to 9.34
@@ -10,6 +23,15 @@
 - fix docs build
 - add agents
 - reorganize layout and simulation sections
+
+
+## [3.3.3](https://github.com/gdsfactory/ubc/releases/tag/v3.3.3) - 2026-02-20
+
+- add gdsfactoryplus integration
+- allow zero length straight rings
+- update sbend offset
+- add more tests
+- add MEEP Y-branch simulation notebook to docs
 
 
 ## [3.3.2](https://github.com/gdsfactory/ubc/releases/tag/v3.3.2) - 2025-11-26
@@ -26,6 +48,12 @@
 
 - update gdsfactory to 9.23
 - bump CI actions (checkout v5, upload-pages-artifact v4, setup-uv v7)
+
+
+## [3.2.1](https://github.com/gdsfactory/ubc/releases/tag/v3.2.1) - 2025-11-26
+
+- update gdsfactory to 9.23
+- bump CI actions
 
 
 ## [3.2.0](https://github.com/gdsfactory/ubc/releases/tag/v3.2.0) - 2025-09-10

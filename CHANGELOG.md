@@ -2,9 +2,32 @@
 
 <!-- towncrier release notes start -->
 
+## [3.3.5](https://github.com/gdsfactory/ubc/releases/tag/v3.3.5) - 2026-11-11
+
+- update gdsfactory to ~=9.51.0 [#596](https://github.com/gdsfactory/ubc/pull/596)
+- add UBC sample projects [#531](https://github.com/gdsfactory/ubc/pull/531)
+- add type tags to all `@cell` components [#518](https://github.com/gdsfactory/ubc/pull/518)
+- add `layer_transitions` to PDK [#523](https://github.com/gdsfactory/ubc/pull/523)
+- enable `sbend="bend_s"` in `route_bundle` strategies [#533](https://github.com/gdsfactory/ubc/pull/533)
+- add zensical docs support [#537](https://github.com/gdsfactory/ubc/pull/537)
+- add interactive layer stack diagram to docs [#576](https://github.com/gdsfactory/ubc/pull/576)
+- remove doroutes dependency and A* routing strategies [#592](https://github.com/gdsfactory/ubc/pull/592)
+- better labels [#500](https://github.com/gdsfactory/ubc/pull/500)
+- add ports for tests [#495](https://github.com/gdsfactory/ubc/pull/495)
+
+
 ## [3.3.4](https://github.com/gdsfactory/ubc/releases/tag/v3.3.4) - 2026-02-24
 
 No significant changes.
+
+
+## [3.3.3](https://github.com/gdsfactory/ubc/releases/tag/v3.3.3) - 2026-02-20
+
+- add gdsfactoryplus integration [#481](https://github.com/gdsfactory/ubc/pull/481)
+- allow zero length straight rings [#484](https://github.com/gdsfactory/ubc/pull/484)
+- update sbend offset [#486](https://github.com/gdsfactory/ubc/pull/486)
+- add more tests [#469](https://github.com/gdsfactory/ubc/pull/469)
+- add MEEP Y-branch simulation notebook to docs [#497](https://github.com/gdsfactory/ubc/pull/497)
 
 
 ## [3.3.2](https://github.com/gdsfactory/ubc/releases/tag/v3.3.2) - 2025-11-26
@@ -20,6 +43,12 @@ No significant changes.
 ## [3.3.0](https://github.com/gdsfactory/ubc/releases/tag/v3.3.0) - 2025-11-26
 
 No significant changes.
+
+
+## [3.2.1](https://github.com/gdsfactory/ubc/releases/tag/v3.2.1) - 2025-11-26
+
+- update gdsfactory to 9.23 [#464](https://github.com/gdsfactory/ubc/pull/464)
+- bump CI actions [#451](https://github.com/gdsfactory/ubc/pull/451), [#453](https://github.com/gdsfactory/ubc/pull/453), [#456](https://github.com/gdsfactory/ubc/pull/456)
 
 
 ## [3.2.0](https://github.com/gdsfactory/ubc/releases/tag/v3.2.0) - 2025-09-10
