@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = "==3.12.*"
 resolution-markers = [
     "sys_platform == 'win32'",
@@ -3848,7 +3848,6 @@ version = "3.3.5"
 source = { editable = "." }
 dependencies = [
     { name = "gdsfactory" },
-    { name = "gdsfactoryplus" },
     { name = "gplugins", extra = ["sax", "tidy3d"] },
     { name = "jsondiff" },
     { name = "pytz" },
@@ -3856,7 +3855,6 @@ dependencies = [
 
 [package.optional-dependencies]
 dev = [
-    { name = "gdsfactoryplus" },
     { name = "pre-commit" },
     { name = "pytest" },
     { name = "pytest-cov" },
@@ -3873,11 +3871,14 @@ docs = [
     { name = "zensical" },
 ]
 
+[package.dev-dependencies]
+dev = [
+    { name = "gdsfactoryplus" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "gdsfactory", specifier = "~=9.51.0" },
-    { name = "gdsfactoryplus" },
-    { name = "gdsfactoryplus", marker = "extra == 'dev'" },
     { name = "gplugins", extras = ["sax", "tidy3d"], specifier = "~=2.1.0" },
     { name = "jsondiff" },
     { name = "jupyter", marker = "extra == 'docs'" },
@@ -3895,6 +3896,9 @@ requires-dist = [
     { name = "zensical", marker = "extra == 'docs'", specifier = ">=0.0.40,<0.2.0" },
 ]
 provides-extras = ["dev", "docs"]
+
+[package.metadata.requires-dev]
+dev = [{ name = "gdsfactoryplus" }]
 
 [[package]]
 name = "uri-template"
