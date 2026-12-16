@@ -16,7 +16,6 @@ dependencies = [
   "gdsfactory~=9.51.0",
   "gplugins[sax,tidy3d]~=2.1.0",
   "jsondiff",
-  "gdsfactoryplus",
   "pytz"
 ]
 description = "ubcpdk pdk"
@@ -30,7 +29,6 @@ version = "3.3.5"
 [project.optional-dependencies]
 dev = [
   "pytest",
-  "gdsfactoryplus",
   "pytest-cov",
   "pytest_regressions",
   "pytest-github-actions-annotate-failures",
@@ -45,6 +43,10 @@ docs = [
   "mkdocstrings[python]>=0.27.0",
   "zensical>=0.0.40,<0.2.0"
 ]
+
+[dependency-groups]
+# proprietary SDK: dev-only, never pulled in by `pip install ubcpdk`
+dev = ["gdsfactoryplus"]
 
 [tool.codespell]
 ignore-words-list = "te, te/tm, te, ba, fpr, fpr_spacing, ro, nd, donot, schem"
