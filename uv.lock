@@ -705,6 +705,18 @@ wheels = [
 ]
 
 [[package]]
+name = "fabcheck"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pydantic" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/95/06/6e53223f75747a9d13ff949d03b59df503f81a705b4a0fbbcc7ee4243ad8/fabcheck-0.2.0.tar.gz", hash = "sha256:e3319c757c8479450c081c989dd9d8a86cc194cad59d6dd4d097623acaef17e9", size = 95382, upload-time = "2026-10-28T14:17:41.062Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7f/e1/1d7b274463f51aaebd7123e7bac29fc49eb5468d7dbc69056fe60ed61ff5/fabcheck-0.2.0-py3-none-any.whl", hash = "sha256:472d5e4d16d24c0ef47101b0091ba7a41f91adc15f0be68f9cbeaa5e24a3decf", size = 67306, upload-time = "2026-10-28T14:17:39.878Z" },
+]
+
+[[package]]
 name = "fastjsonschema"
 version = "2.22.2"
 source = { registry = "https://pypi.org/simple" }
@@ -880,12 +892,13 @@ wheels = [
 
 [[package]]
 name = "gdsfactoryplus"
-version = "2.2.485"
+version = "2.4.622"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "circulax" },
     { name = "doroutes" },
     { name = "elvis-lvs" },
+    { name = "fabcheck" },
     { name = "gdsfactory" },
     { name = "gsim", marker = "platform_machine != 'aarch64' or sys_platform != 'linux'" },
     { name = "httpx" },
@@ -898,12 +911,13 @@ dependencies = [
     { name = "sax" },
     { name = "typer" },
     { name = "vlsirtools" },
+    { name = "vtk", marker = "platform_machine != 'aarch64' or sys_platform != 'linux'" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f8/80/b790672537a3f7d78b354188c89afc4759ce4acc36254df7578c516fa6cb/gdsfactoryplus-2.2.485-cp312-cp312-macosx_11_0_universal2.whl", hash = "sha256:9a7b68f48415c165f8d4d6b0af722f8665b518198b825fe7ea5fdd0adeb8fcc1", size = 2749948, upload-time = "2026-10-19T18:00:42.867Z" },
-    { url = "https://files.pythonhosted.org/packages/3c/f9/49efa21be845f51a535ced03267ce33b56c081371d0115f5164da34676b3/gdsfactoryplus-2.2.485-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:d7f17e8bf62381055a3da4c63cff3d06c066883c4c8497678013379efbf143d7", size = 3011556, upload-time = "2026-10-19T18:00:45.665Z" },
-    { url = "https://files.pythonhosted.org/packages/69/3a/439e2cf78d1b3737711e8a40004c29dc175c36d5966c307a64c74c284741/gdsfactoryplus-2.2.485-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:aa9d0295969067faf605681e59618c816b9ffcd260e9c993bbbf8cea586eabf3", size = 3058201, upload-time = "2026-10-19T18:00:47.388Z" },
-    { url = "https://files.pythonhosted.org/packages/0a/b6/53cb8daad783ba14f125ceb6d95d6b68f260d55f3cc35a82d583a2ca5814/gdsfactoryplus-2.2.485-cp312-cp312-win_amd64.whl", hash = "sha256:5b637eb9b8a9911102aea1cbfbd488f9a0ca25880465846107492ecdc15d0d37", size = 2553361, upload-time = "2026-10-19T18:00:49.294Z" },
+    { url = "https://files.pythonhosted.org/packages/83/3e/009497dc42cac448a06550fc3408796f45cf9669dc6cb9a25449e5e5c19a/gdsfactoryplus-2.4.622-cp312-cp312-macosx_11_0_universal2.whl", hash = "sha256:2953a0b42315845b99d30d3bc0f5f4cbd97c384fe46635d69a6f2b8ae12c3b77", size = 5813861, upload-time = "2026-12-17T22:52:15.068Z" },
+    { url = "https://files.pythonhosted.org/packages/92/a6/68f494612f17561bfc3f84749f04aba52ecec39bbc1e1191d769032539f0/gdsfactoryplus-2.4.622-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:057e0ce5dc18f4643f59701fffb0a8c506cf27bbdff31eb0898d76475685a951", size = 3281152, upload-time = "2026-12-17T22:52:17.058Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/52/9de0dcc13d714db42ea455e04561186b1082ab3565149ff1b72ad4589b88/gdsfactoryplus-2.4.622-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:c8bae831bca8758b91650f99d270e7f7ed9704ad2bfb5d7f4fb67e6a29e6a033", size = 3333894, upload-time = "2026-12-17T22:52:18.833Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/04/50620920112333dd4ee6b56cf03c38d9f3c69162b7180bc118acf4a06a8f/gdsfactoryplus-2.4.622-cp312-cp312-win_amd64.whl", hash = "sha256:4bdcccd2db7d0b8af0a068bf210928a193921b472f82cf34d4628f8129b86743", size = 2817520, upload-time = "2026-12-17T22:52:20.758Z" },
 ]
 
 [[package]]
